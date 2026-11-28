@@ -1,0 +1,557 @@
+[
+  {
+    "dish_name": "Man Chow Soup Veg",
+    "price": 6.5,
+    "image": "https://restaurant-surya.com/img/Lung%20Fung%20Soup.jpg"
+  },
+  {
+    "dish_name": "Surya Shorba",
+    "price": 6.5,
+    "image": "https://restaurant-surya.com/img/1784973702_surya%20shoup.jpg"
+  },
+  {
+    "dish_name": "Cobra Indian Beer 0.33l",
+    "price": 3.9,
+    "image": "https://restaurant-surya.com/img/Cobra%20Indian%20Beer.jpg"
+  },
+  {
+    "dish_name": "Plain Pappadum",
+    "price": 5.9,
+    "image": "https://restaurant-surya.com/img/Plain%20Pappadum.jpg"
+  },
+  {
+    "dish_name": "Masala Pappadum",
+    "price": 6.5,
+    "image": "https://restaurant-surya.com/img/Masala%20Pappadum.jpg"
+  },
+  {
+    "dish_name": "Mix Pakora",
+    "price": 6.9,
+    "image": "https://restaurant-surya.com/img/Mix%20Pakora.jpg"
+  },
+  {
+    "dish_name": "Paneer Pakora",
+    "price": 9.9,
+    "image": "https://restaurant-surya.com/img/Paneer%20Pakora.jpg"
+  },
+  {
+    "dish_name": "Egg Pakora",
+    "price": 7.9,
+    "image": "https://restaurant-surya.com/img/Egg%20Pakora.jpg"
+  },
+  {
+    "dish_name": "Onion Pakora",
+    "price": 6.9,
+    "image": "https://restaurant-surya.com/img/Onion%20Bhaji.jpg"
+  },
+  {
+    "dish_name": "Vegetable Samosa",
+    "price": 8.9,
+    "image": "https://restaurant-surya.com/img/Vegetable%20Samosa.jpg"
+  },
+  {
+    "dish_name": "Vegetable Cutlet",
+    "price": 7.9,
+    "image": "https://restaurant-surya.com/img/Vegetable%20Cutlet.jpg"
+  },
+  {
+    "dish_name": "Veg Spring Roll",
+    "price": 7.9,
+    "image": "https://restaurant-surya.com/img/Veg%20Spring%20Roll.jpg"
+  },
+  {
+    "dish_name": "DAL TADKA",
+    "price": 14.9,
+    "image": "https://restaurant-surya.com/img/DAL%20TADKA.jpg"
+  },
+  {
+    "dish_name": "DAL MAKHANI",
+    "price": 14.9,
+    "image": "https://restaurant-surya.com/img/DAL%20MAKHANI.jpg"
+  },
+  {
+    "dish_name": "Veg Korma",
+    "price": 14.9,
+    "image": "https://restaurant-surya.com/img/Mixed%20Vegetable%20Curry.jpg"
+  },
+  {
+    "dish_name": "SWEET CORN SOUP-VEG",
+    "price": 6.5,
+    "image": "https://restaurant-surya.com/img/SWEET%20CORN%20SOUP-VEG.jpg"
+  },
+  {
+    "dish_name": "LAMM CURRY",
+    "price": 23.9,
+    "image": "https://restaurant-surya.com/img/LAMM%20CURRY.jpg"
+  },
+  {
+    "dish_name": "LAMM MADRAS",
+    "price": 23.9,
+    "image": "https://restaurant-surya.com/img/LAMM%20MADRAS.jpg"
+  },
+  {
+    "dish_name": "LAMM VINDALOO",
+    "price": 23.9,
+    "image": "https://restaurant-surya.com/img/LAMM%20VINDALOO.jpg"
+  },
+  {
+    "dish_name": "LAMM KORMA",
+    "price": 23.9,
+    "image": "https://restaurant-surya.com/img/LAMM%20KORMA.jpg"
+  },
+  {
+    "dish_name": "Saag Gosht",
+    "price": 23.9,
+    "image": "https://restaurant-surya.com/img/Saag%20Gosht.jpg"
+  },
+  {
+    "dish_name": "VEG BIRYANI",
+    "price": 16.9,
+    "image": "https://restaurant-surya.com/img/VEGETABLE%20BIRYANI.jpg"
+  },
+  {
+    "dish_name": "CHICKEN BIRYANI",
+    "price": 18.9,
+    "image": "https://restaurant-surya.com/img/CHICKEN%20BIRYANI.jpg"
+  },
+  {
+    "dish_name": "EGG BIRYANI",
+    "price": 16.9,
+    "image": "https://restaurant-surya.com/img/egg%20biryani.jpg"
+  },
+  {
+    "dish_name": "PRAWNS BIRYANI",
+    "price": 23.9,
+    "image": "https://restaurant-surya.com/img/PRAWNS%20BIRYANI.jpg"
+  },
+  {
+    "dish_name": "MUTTON BIRYANI",
+    "price": 21.9,
+    "image": "https://restaurant-surya.com/img/mutton%20biryani.jpg"
+  },
+  {
+    "dish_name": "PLAIN NAAN",
+    "price": 2.5,
+    "image": "https://restaurant-surya.com/img/PLAIN%20NAAN.jpg"
+  },
+  {
+    "dish_name": "BUTTER NAAN",
+    "price": 2.9,
+    "image": "https://restaurant-surya.com/img/BUTTER%20NAAN.jpg"
+  },
+  {
+    "dish_name": "GARLIC NAAN",
+    "price": 3.5,
+    "image": "https://restaurant-surya.com/img/GARLIC%20NAAN.jpg"
+  },
+  {
+    "dish_name": "Paneer Naan",
+    "price": 4.5,
+    "image": "https://restaurant-surya.com/img/CHEESE%20NAAN.jpg"
+  },
+  {
+    "dish_name": "KEEMA NAAN",
+    "price": 5.5,
+    "image": "https://restaurant-surya.com/img/KEEMA%20NAAN.jpg"
+  },
+  {
+    "dish_name": "Paneer Paratha",
+    "price": 4.5,
+    "image": "https://restaurant-surya.com/img/PANEER%20NAAN.jpg"
+  },
+  {
+    "dish_name": "PESHAWARI NAAN",
+    "price": 4.5,
+    "image": "https://restaurant-surya.com/img/PESHAWARI%20NAAN.jpg"
+  },
+  {
+    "dish_name": "Aloo Kulcha",
+    "price": 4.0,
+    "image": "https://restaurant-surya.com/img/Aloo%20Kulcha.jpg"
+  },
+  {
+    "dish_name": "Plain Roti",
+    "price": 2.5,
+    "image": "https://restaurant-surya.com/img/TANDOORI%20ROTI.jpg"
+  },
+  {
+    "dish_name": "Butter Roti",
+    "price": 2.9,
+    "image": "https://restaurant-surya.com/img/GARLIC%20ROTI.jpg"
+  },
+  {
+    "dish_name": "CHICKEN CURRY",
+    "price": 16.9,
+    "image": "https://restaurant-surya.com/img/CHICKEN%20CURRY.jpg"
+  },
+  {
+    "dish_name": "CHICKEN KORMA",
+    "price": 17.9,
+    "image": "https://restaurant-surya.com/img/CHICKEN%20KORMA.jpg"
+  },
+  {
+    "dish_name": "CHICKEN VINDALOO",
+    "price": 16.9,
+    "image": "https://restaurant-surya.com/img/CHICKEN%20VINDALOO.jpg"
+  },
+  {
+    "dish_name": "Saag Murgh",
+    "price": 16.9,
+    "image": "https://restaurant-surya.com/img/CHICKEN%20PALAK.jpg"
+  },
+  {
+    "dish_name": "CHICKEN JALFREZI",
+    "price": 16.9,
+    "image": "https://restaurant-surya.com/img/CHICKEN%20JALFREZI.jpg"
+  },
+  {
+    "dish_name": "Karahi Chicken",
+    "price": 16.9,
+    "image": "https://restaurant-surya.com/img/CHICKEN%20KARAHI.jpg"
+  },
+  {
+    "dish_name": "CHICKEN DO PYAZA",
+    "price": 14.9,
+    "image": "https://restaurant-surya.com/img/CHICKEN%20DO%20PYAZA.jpg"
+  },
+  {
+    "dish_name": "BUTTER CHICKEN",
+    "price": 16.9,
+    "image": "https://restaurant-surya.com/img/BUTTER%20CHICKEN.jpg"
+  },
+  {
+    "dish_name": "CHICKEN JALFREZI",
+    "price": 14.9,
+    "image": "https://restaurant-surya.com/img/CHICKEN%20JALFREZI.jpg"
+  },
+  {
+    "dish_name": "CHICKEN KARAHI",
+    "price": 16.9,
+    "image": "https://restaurant-surya.com/img/CHICKEN%20KARAHI.jpg"
+  },
+  {
+    "dish_name": "CHICKEN MANGO",
+    "price": 16.9,
+    "image": "https://restaurant-surya.com/img/CHICKEN%20MANGO.jpg"
+  },
+  {
+    "dish_name": "BUTTER CHICKEN",
+    "price": 15.9,
+    "image": "https://restaurant-surya.com/img/BUTTER%20CHICKEN.jpg"
+  },
+  {
+    "dish_name": "PANEER BUTTER MASALA",
+    "price": 16.9,
+    "image": "https://restaurant-surya.com/img/PANEER%20BUTTER%20MASALA.jpg"
+  },
+  {
+    "dish_name": "Paneer Madras",
+    "price": 16.9,
+    "image": "https://restaurant-surya.com/img/PANEER%20KADAI.jpg"
+  },
+  {
+    "dish_name": "PALAK PANEER",
+    "price": 16.9,
+    "image": "https://restaurant-surya.com/img/PALAK%20PANEER.jpg"
+  },
+  {
+    "dish_name": "SHAHI PANEER",
+    "price": 16.9,
+    "image": "https://restaurant-surya.com/img/SHAHI%20PANEER.jpg"
+  },
+  {
+    "dish_name": "PANEER DO PYAZA",
+    "price": 16.9,
+    "image": "https://restaurant-surya.com/img/PANEER%20DO%20PYAZA.jpg"
+  },
+  {
+    "dish_name": "MATAR PANEER",
+    "price": 16.9,
+    "image": "https://restaurant-surya.com/img/MATAR%20PANEER.jpg"
+  },
+  {
+    "dish_name": "CHILLI PANEER",
+    "price": 11.9,
+    "image": "https://restaurant-surya.com/img/CHILLI%20PANEER.jpg"
+  },
+  {
+    "dish_name": "PANEER JALFREZI",
+    "price": 14.9,
+    "image": "https://restaurant-surya.com/img/PANEER%20JALFREZI.jpg"
+  },
+  {
+    "dish_name": "PANEER BHURJI",
+    "price": 16.9,
+    "image": "https://restaurant-surya.com/img/PANEER%20BHURJI.jpg"
+  },
+  {
+    "dish_name": "Karahi Paneer",
+    "price": 16.9,
+    "image": "https://restaurant-surya.com/img/PANEER%20BUTTER%20MASALA.jpg"
+  },
+  {
+    "dish_name": "PANEER TIKKA MASALA",
+    "price": 16.9,
+    "image": "https://restaurant-surya.com/img/PANEER%20TIKKA%20MASALA.jpg"
+  },
+  {
+    "dish_name": "Paneer Kolhapuri",
+    "price": 16.9,
+    "image": "https://restaurant-surya.com/img/PANEER%20KADAI.jpg"
+  },
+  {
+    "dish_name": "DAL TADKA",
+    "price": 14.9,
+    "image": "https://restaurant-surya.com/img/DAL%20TADKA.jpg"
+  },
+  {
+    "dish_name": "DAL MAKHANI",
+    "price": 14.9,
+    "image": "https://restaurant-surya.com/img/DAL%20MAKHANI.jpg"
+  },
+  {
+    "dish_name": "MIX DAL",
+    "price": 14.9,
+    "image": "https://restaurant-surya.com/img/MIX%20DAL.jpg"
+  },
+  {
+    "dish_name": "DAL PALAK",
+    "price": 14.9,
+    "image": "https://restaurant-surya.com/img/DAL%20PALAK.jpg"
+  },
+  {
+    "dish_name": "Fish Amritsari (Salmon)",
+    "price": 20.9,
+    "image": "https://restaurant-surya.com/img/Fish%20Curry.jpg"
+  },
+  {
+    "dish_name": "SHAHI PANEER",
+    "price": 16.9,
+    "image": "https://restaurant-surya.com/img/SHAHI%20PANEER.jpg"
+  },
+  {
+    "dish_name": "Masala Bhindi",
+    "price": 14.9,
+    "image": "https://restaurant-surya.com/img/Masala%20Bhindi.jpg"
+  },
+  {
+    "dish_name": "Aloo Gobi",
+    "price": 14.5,
+    "image": "https://restaurant-surya.com/img/Aloo%20Gobi.jpg"
+  },
+  {
+    "dish_name": "Chana Masala",
+    "price": 14.9,
+    "image": "https://restaurant-surya.com/img/Chana%20Masala.jpg"
+  },
+  {
+    "dish_name": "Malai Kofta",
+    "price": 16.5,
+    "image": "https://restaurant-surya.com/img/Malai%20Kofta.jpg"
+  },
+  {
+    "dish_name": "Goan Jheenga",
+    "price": 23.9,
+    "image": "https://restaurant-surya.com/img/Garnelen%20Curry.jpg"
+  },
+  {
+    "dish_name": "Makhni Jheenga",
+    "price": 23.9,
+    "image": "https://restaurant-surya.com/img/Garnelen%20Masala.jpg"
+  },
+  {
+    "dish_name": "Hariyali Jheenga",
+    "price": 23.9,
+    "image": "https://restaurant-surya.com/img/Hariyali%20Jheenga.jpg"
+  },
+  {
+    "dish_name": "Prawns Madras",
+    "price": 23.9,
+    "image": "https://restaurant-surya.com/img/Prawns%20Madras.jpg"
+  },
+  {
+    "dish_name": "TANDOORI CHICKEN",
+    "price": 11.5,
+    "image": "https://restaurant-surya.com/img/TANDOORI%20CHICKEN.jpg"
+  },
+  {
+    "dish_name": "TANDOORI LAMB CHOPS",
+    "price": 11.9,
+    "image": "https://restaurant-surya.com/img/TANDOORI%20LAMB%20CHOPS.jpg"
+  },
+  {
+    "dish_name": "CHICKEN TIKKA",
+    "price": 11.9,
+    "image": "https://restaurant-surya.com/img/CHICKEN%20TIKKA.jpg"
+  },
+  {
+    "dish_name": "CHICKEN ACHARI TIKKA",
+    "price": 11.9,
+    "image": "https://restaurant-surya.com/img/CHICKEN%20ACHARI%20TIKKA.jpg"
+  },
+  {
+    "dish_name": "CHICKEN MALAI TIKKA",
+    "price": 11.9,
+    "image": "https://restaurant-surya.com/img/CHICKEN%20MALAI%20TIKKA.jpg"
+  },
+  {
+    "dish_name": "PANEER ACHARI TIKKA",
+    "price": 11.9,
+    "image": "https://restaurant-surya.com/img/PANEER%20ACHARI%20TIKKA.jpg"
+  },
+  {
+    "dish_name": "PANEER MINT TIKKA",
+    "price": 11.9,
+    "image": "https://restaurant-surya.com/img/PANEER%20MINT%20TIKKA.jpg"
+  },
+  {
+    "dish_name": "PANEER MALAI TIKKA",
+    "price": 8.5,
+    "image": "https://restaurant-surya.com/img/PANEER%20MALAI%20TIKKA.jpg"
+  },
+  {
+    "dish_name": "Jheenga Sabji",
+    "price": 23.9,
+    "image": "https://restaurant-surya.com/img/Jheenga%20Sabji.jpg"
+  },
+  {
+    "dish_name": "Masala Naan",
+    "price": 3.5,
+    "image": "https://restaurant-surya.com/img/Masala%20Naan.jpg"
+  },
+  {
+    "dish_name": "Onion Naan",
+    "price": 3.5,
+    "image": "https://restaurant-surya.com/img/Onion%20Naan.jpg"
+  },
+  {
+    "dish_name": "Aloo Paratha",
+    "price": 4.0,
+    "image": "https://restaurant-surya.com/img/Aloo%20Paratha.jpg"
+  },
+  {
+    "dish_name": "Podhina Paratha",
+    "price": 3.5,
+    "image": "https://restaurant-surya.com/img/Podhina%20Paratha.jpg"
+  },
+  {
+    "dish_name": "Lacha Naan",
+    "price": 4.0,
+    "image": "https://restaurant-surya.com/img/Lacha%20Naan.jpg"
+  },
+  {
+    "dish_name": "Tomato Shorba",
+    "price": 6.5,
+    "image": "https://restaurant-surya.com/img/Tomato%20Shorba.jpg"
+  },
+  {
+    "dish_name": "Kingfisher Beer 0.33l",
+    "price": 3.9,
+    "image": "https://restaurant-surya.com/img/Kingfisher%20Beer.jpg"
+  },
+  {
+    "dish_name": "Mango Lassi 0.3l",
+    "price": 4.2,
+    "image": "https://restaurant-surya.com/img/Mango%20Lassi.jpg"
+  },
+  {
+    "dish_name": "Pomegranate Lassi 0.3l",
+    "price": 4.2,
+    "image": "https://restaurant-surya.com/img/Pomegranate%20Lassi.jpg"
+  },
+  {
+    "dish_name": "Passion Fruit Lassi 0.3l",
+    "price": 4.2,
+    "image": "https://restaurant-surya.com/img/Passion%20Fruit%20Lassi.jpg"
+  },
+  {
+    "dish_name": "Coconut Lassi 0.3l",
+    "price": 4.2,
+    "image": "https://restaurant-surya.com/img/Coconut%20Lassi.jpg"
+  },
+  {
+    "dish_name": "Lemongrass Lassi 0.3l",
+    "price": 4.2,
+    "image": "https://restaurant-surya.com/img/Lemongrass%20Lassi.jpg"
+  },
+  {
+    "dish_name": "Coca-Cola Regular 0.33l",
+    "price": 3.6,
+    "image": "https://restaurant-surya.com/img/Coca-Cola%20Regular.jpg"
+  },
+  {
+    "dish_name": "Fanta Orange 0.33l",
+    "price": 3.6,
+    "image": "https://restaurant-surya.com/img/Fanta%20Orange.jpg"
+  },
+  {
+    "dish_name": "Sprite 1.5l",
+    "price": 5.5,
+    "image": "https://restaurant-surya.com/img/Sprite.jpg"
+  },
+  {
+    "dish_name": "Romerquelle still 0.33l",
+    "price": 3.6,
+    "image": "https://restaurant-surya.com/img/still.jpg"
+  },
+  {
+    "dish_name": "Iced tea 0.33l",
+    "price": 3.6,
+    "image": "https://restaurant-surya.com/img/Iced%20tea.jpg"
+  },
+  {
+    "dish_name": "Iced tea 1.5l",
+    "price": 5.5,
+    "image": "https://restaurant-surya.com/img/Iced%20tea.jpg"
+  },
+  {
+    "dish_name": "Mango juice 1.0l",
+    "price": 5.5,
+    "image": "https://restaurant-surya.com/img/Mango%20Lassi.jpg"
+  },
+  {
+    "dish_name": "Lychee juice 1.0l",
+    "price": 5.5,
+    "image": "https://restaurant-surya.com/img/Lychee%20juice.jpg"
+  },
+  {
+    "dish_name": "Guava juice 1.0l",
+    "price": 5.5,
+    "image": "https://restaurant-surya.com/img/Guava%20juice.jpg"
+  },
+  {
+    "dish_name": "Mango Lamm",
+    "price": 23.9,
+    "image": "https://restaurant-surya.com/img/Mango%20Lamm.jpg"
+  },
+  {
+    "dish_name": "Karahi Gosht",
+    "price": 23.9,
+    "image": "https://restaurant-surya.com/img/Karahi%20Gosht.jpg"
+  },
+  {
+    "dish_name": "Kashmiri Rogan Josh",
+    "price": 23.9,
+    "image": "https://restaurant-surya.com/img/Kashmiri%20Rogan%20Josh.jpg"
+  },
+  {
+    "dish_name": "Achari Gosht",
+    "price": 23.9,
+    "image": "https://restaurant-surya.com/img/Achari%20Gosht.jpg"
+  },
+  {
+    "dish_name": "Keema Mattar",
+    "price": 23.9,
+    "image": "https://restaurant-surya.com/img/Keema%20Mattar.jpg"
+  },
+  {
+    "dish_name": "Lamm Bhunna",
+    "price": 23.9,
+    "image": "https://restaurant-surya.com/img/Lamm%20Bhunna.jpg"
+  },
+  {
+    "dish_name": "Karahi Gosht",
+    "price": 23.9,
+    "image": "https://restaurant-surya.com/img/Karahi%20Gosht.jpg"
+  }
+]
