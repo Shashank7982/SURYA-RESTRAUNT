@@ -1,4 +1,4 @@
-# Restraunt Workflow Management System 
+# Restaurant Workflow Management System 
 
 Implement exactly the screenshot and nothing else
 
